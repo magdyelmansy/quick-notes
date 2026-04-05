@@ -1,0 +1,14 @@
+<h3>My notes</h3>
+
+
+<ul class="list-unstyled">
+    @for (item of notesArr(); track $index) {
+    <li class="p-4 mb-3 bg-primary-subtle rounded-4 cursor-pointer" role="button" [routerLink]="`/home/notes/${item.id}`">
+        {{item.quote}}
+    </li>
+    }
+</ul>
+
+
+
+<!-- <button mat-raised-button routerLink="123">show note</button> -->

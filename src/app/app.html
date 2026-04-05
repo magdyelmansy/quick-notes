@@ -1,0 +1,12 @@
+@if(this.authService.isActive()) {
+<mat-toolbar class="d-flex justify-content-between  bg-info p-4 mb-5">
+  <span>Welcome userName</span>
+  <button mat-raised-button (click)="logout()">logout</button>
+</mat-toolbar>
+}
+
+
+
+<div class="container h-100">
+  <router-outlet />
+</div>

@@ -1,0 +1,23 @@
+<div class="h-100 d-flex align-items-center justify-content-center flex-column">
+  <form class="form-signin d-flex flex-column p-5 bg-secondary rounded-5" [formGroup]="signup" (ngSubmit)="cerateAccount()">
+    <h1 class="h3 mb-3 font-weight-normal">Create account</h1>
+
+    <mat-form-field appearance="outline">
+      <mat-label>email</mat-label>
+      <input type="email" [formControl]="signup.controls.email" matInput placeholder="Enter your email">
+    </mat-form-field>
+    <mat-form-field appearance="outline">
+      <mat-label>name</mat-label>
+      <input [formControl]="signup.controls.name" matInput placeholder="name" type="text">
+    </mat-form-field>
+    <mat-form-field appearance="outline">
+      <mat-label>password</mat-label>
+      <input [formControl]="signup.controls.password" matInput placeholder="password" type="password">
+    </mat-form-field>
+
+
+    <button mat-raised-button type="submit" [disabled]="signup.invalid">submit</button>
+  </form>
+
+ <button class="link-primary mt-4" [routerLink]="'/auth/login'">already have account</button>
+</div>

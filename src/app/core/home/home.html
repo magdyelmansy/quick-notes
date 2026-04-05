@@ -1,0 +1,13 @@
+<p class="mt-4">home works!</p>
+<ul class="list-unstyled">
+    @for (item of [1, 2, 3, 4, 5]; track $index) {
+    <li class="p-4 mb-3 bg-danger-subtle rounded-4 cursor-pointer" role="button">
+        show full dummy list item "not working"
+    </li>
+    }
+
+    <li [routerLink]="'notes'" class="p-4 mb-3 bg-danger-subtle rounded-4" role="button">
+        show full notes list
+    </li>
+</ul>
+<!-- <button mat-flat-button color="danger" [routerLink]="'notes'">test</button> -->
